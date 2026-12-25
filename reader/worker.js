@@ -104,6 +104,8 @@ async function frame({ px, W, H, off, lost }) {
     const who = n(isMe) >= 6 ? 'me' : n(isThem) >= 6 ? 'them' : n(c => far(c, bg) < 24) >= 8 ? 'x' : 'o';
     L.push({ x0: b.x0, x1: b.x1, y0: b.y0, y1: b.y1, cy, who });
   }
+  // Our bubbles all end at the same place on the right. One that ends elsewhere is inside a picture, such as a screenshot of another chat.
+  for (const b of L) if (b.who === 'me') { let x = W - 1; while (x > b.x1 && !isMe(at(x, b.cy))) x--; b.edge = x; }
   // message text is white on blue, and white or black on grey; quoted replies and link buttons aren't
   for (const b of L) if (b.who === 'me' || b.who === 'them') {
     let n = 0; for (let y = b.y0 | 0; y < b.y1; y += 1) for (let x = b.x0 | 0; x < b.x1; x += 1) { const c = at(x, y); if (b.who === 'me' || dark ? Math.min(...c) > 130 : Math.max(...c) < 90) n++; }
@@ -128,13 +130,20 @@ async function frame({ px, W, H, off, lost }) {
     if (hit) { skipped++; b.t = hit.t; b.s = hit.s; } else Object.assign(b, await readLine(px, W, H, cv, b));
   }
   before = { L, off };
-  return { lines: L.filter(b => b.t && b.s > .5).map(b => ({ y: b.cy + off, x0: b.x0, x1: b.x1, who: b.who, join: b.join, t: b.t, s: b.s })), lost, skipped, find: t1 - t0, read: performance.now() - t1 };
+  return { lines: L.filter(b => b.t && b.s > .5).map(b => ({ y: b.cy + off, x0: b.x0, x1: b.x1, who: b.who, edge: b.edge, join: b.join, t: b.t, s: b.s })), lost, skipped, find: t1 - t0, read: performance.now() - t1 };
 }
 
+/** One time label, cut out and enlarged. */
+async function label({ px, W, H }) {
+  const boxes = (await findBoxes(px, W, H)).filter(b => b.x1 - b.x0 > 90 && Math.abs(b.x0 + b.x1 - W) < 120).sort((a, b) => Math.abs(a.y0 + a.y1 - H) - Math.abs(b.y0 + b.y1 - H));
+  if (!boxes[0]) return null;
+  const cv = new OffscreenCanvas(W, H); cv.getContext('2d').putImageData(new ImageData(px, W, H), 0, 0);
+  return readCrop(cv, boxes[0], boxes[0].x0, boxes[0].x1);
+}
 onmessage = async e => {
   try {
     if (e.data.init) { await init(); postMessage({ ready: 1 }); }
     else if (e.data.reset) before = null;
-    else postMessage({ done: await frame(e.data) });
+    else postMessage({ done: await (e.data.label ? label : frame)(e.data) });
   } catch (x) { postMessage({ error: String(x && x.message || x) }); }
 };
