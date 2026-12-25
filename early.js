@@ -1,1 +1,1 @@
-try { if (location.hash || localStorage.getItem('lyn-report') || localStorage.getItem('lyn-answer')) document.documentElement.classList.add('returning'); } catch {}
+try { if (location.hash || sessionStorage.getItem('lyn-opened') || localStorage.getItem('lyn-report') || localStorage.getItem('lyn-answer')) document.documentElement.classList.add('returning'); } catch {}
