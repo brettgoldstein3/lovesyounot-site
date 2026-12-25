@@ -1,0 +1,2 @@
+import{p as e}from"./index-DrXXTMyO.js";var t=`
+<<end>>`,n={402:`unpaid`,413:`too_long`,422:`refused`,429:`busy`},r={async ask(r,i,a,{signal:o}){let s=await fetch(`/api/read`,{method:`POST`,signal:o,headers:{"content-type":`application/json`},body:JSON.stringify({stage:r,input:i,extra:a})});if(!s.ok)throw new e(n[s.status]??`failed`);let c=await s.text();if(!c.endsWith(t))throw new e(`failed`);return c.slice(0,-8)}};export{r as server};
