@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>Sage</title>
+<defs></defs>
+<g transform="translate(256 256)" stroke="#141316" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 0 L-49 -118.30 Q-68 -173 0 -223 Q68 -173 49 -118.30 Z" fill="#accf94" transform="rotate(0)"/>
+<path d="M0 0 L-49 -118.30 Q-68 -173 0 -223 Q68 -173 49 -118.30 Z" fill="#accf94" transform="rotate(45)"/>
+<path d="M0 0 L-49 -118.30 Q-68 -173 0 -223 Q68 -173 49 -118.30 Z" fill="#accf94" transform="rotate(90)"/>
+<path d="M0 0 L-49 -118.30 Q-68 -173 0 -223 Q68 -173 49 -118.30 Z" fill="#accf94" transform="rotate(135)"/>
+<path d="M0 0 L-49 -118.30 Q-68 -173 0 -223 Q68 -173 49 -118.30 Z" fill="#accf94" transform="rotate(180)"/>
+<path d="M0 0 L-49 -118.30 Q-68 -173 0 -223 Q68 -173 49 -118.30 Z" fill="#accf94" transform="rotate(225)"/>
+<path d="M0 0 L-49 -118.30 Q-68 -173 0 -223 Q68 -173 49 -118.30 Z" fill="#accf94" transform="rotate(270)"/>
+<path d="M0 0 L-49 -118.30 Q-68 -173 0 -223 Q68 -173 49 -118.30 Z" fill="#accf94" transform="rotate(315)"/>
+<circle r="102" fill="#ffda39"/>
+<ellipse cx="-42" cy="-27" rx="12" ry="18" stroke="none" fill="#211815"/><ellipse cx="22" cy="-27" rx="12" ry="18" stroke="none" fill="#211815"/><path fill="none" stroke-width="12" d="M-29 35 Q-6 49 17 34"/><path fill="none" stroke-width="9" d="M-61 -57 Q-46 -68 -31 -61"/></g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>Prism</title>
+<defs></defs>
+<g transform="translate(256 256)" stroke="#141316" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 0 L-54 -130.37 C-74 -185 -46 -222 0 -222 C46 -222 74 -185 54 -130.37 Z" fill="#ff4fa5" transform="rotate(0)"/>
+<path d="M0 0 L-54 -130.37 C-74 -185 -46 -222 0 -222 C46 -222 74 -185 54 -130.37 Z" fill="#ff796a" transform="rotate(45)"/>
+<path d="M0 0 L-54 -130.37 C-74 -185 -46 -222 0 -222 C46 -222 74 -185 54 -130.37 Z" fill="#ff9226" transform="rotate(90)"/>
+<path d="M0 0 L-54 -130.37 C-74 -185 -46 -222 0 -222 C46 -222 74 -185 54 -130.37 Z" fill="#fff265" transform="rotate(135)"/>
+<path d="M0 0 L-54 -130.37 C-74 -185 -46 -222 0 -222 C46 -222 74 -185 54 -130.37 Z" fill="#88eb57" transform="rotate(180)"/>
+<path d="M0 0 L-54 -130.37 C-74 -185 -46 -222 0 -222 C46 -222 74 -185 54 -130.37 Z" fill="#11e6d3" transform="rotate(225)"/>
+<path d="M0 0 L-54 -130.37 C-74 -185 -46 -222 0 -222 C46 -222 74 -185 54 -130.37 Z" fill="#46a5ff" transform="rotate(270)"/>
+<path d="M0 0 L-54 -130.37 C-74 -185 -46 -222 0 -222 C46 -222 74 -185 54 -130.37 Z" fill="#ac67ff" transform="rotate(315)"/>
+<circle r="102" fill="#ffda39"/>
+<ellipse cx="-35" cy="-17" rx="12" ry="18" stroke="none" fill="#211815"/><ellipse cx="35" cy="-17" rx="12" ry="18" stroke="none" fill="#211815"/><path fill="none" stroke-width="12" d="M14 -55 Q37 -73 56 -50"/><path fill="none" stroke-width="12" d="M-12 37 Q19 49 36 20"/></g></svg>
