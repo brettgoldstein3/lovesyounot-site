@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img"><title>Daisy</title><g transform="translate(256 256)" stroke="#141316" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0)" fill="white" d="M-32 -66 L-56 -130 C-76 -185 -46 -222 0 -222 S76 -185 56 -130 L32 -66Z"/>
+<path transform="rotate(45)" fill="white" d="M-32 -66 L-56 -130 C-76 -185 -46 -222 0 -222 S76 -185 56 -130 L32 -66Z"/>
+<path transform="rotate(90)" fill="white" d="M-32 -66 L-56 -130 C-76 -185 -46 -222 0 -222 S76 -185 56 -130 L32 -66Z"/>
+<path transform="rotate(180)" fill="white" d="M-32 -66 L-56 -130 C-76 -185 -46 -222 0 -222 S76 -185 56 -130 L32 -66Z"/>
+<path transform="rotate(225)" fill="white" d="M-32 -66 L-56 -130 C-76 -185 -46 -222 0 -222 S76 -185 56 -130 L32 -66Z"/>
+<path transform="rotate(270)" fill="white" d="M-32 -66 L-56 -130 C-76 -185 -46 -222 0 -222 S76 -185 56 -130 L32 -66Z"/>
+<path transform="rotate(315)" fill="white" d="M-32 -66 L-56 -130 C-76 -185 -46 -222 0 -222 S76 -185 56 -130 L32 -66Z"/><path fill="white" d="M105 108 C119 94 192 121 210 158 C234 209 180 239 145 208 C121 187 92 121 105 108Z"/><circle r="102" fill="#FFDA39"/><g fill="#321C10" stroke="none"><ellipse cx="-32" cy="-22" rx="11" ry="18"/><ellipse cx="32" cy="-22" rx="11" ry="18"/></g><path fill="#321C10" stroke="none" d="M-34 29 Q0 49 32 28 Q37 25 34 32 Q3 78 -34 32Z"/><path data-tear="" fill="#25B9F6" stroke="none" d="M-42 -1 C-45 -1 -68 39 -68 53 A25 25 0 0 0 -18 53 C-18 39 -39 -1 -42 -1Z"/></g></svg>
