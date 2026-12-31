@@ -1,0 +1,1 @@
+async function e(e,t){let n=await t();if(e)for(let e of[750,1500,3e3]){if(!n||n.open||n.refunded)break;await new Promise(t=>setTimeout(t,e)),n=await t()}return n}export{e as t};
